@@ -4,10 +4,10 @@
 # Live cask file in a tap repo should be named Casks/yakkl.rb
 
 cask "yakkl" do
-  version "0.125.0"
-  sha256 "ef92541f2bf24e9189274f38e9e7987674ce487a92c070876932ef0d1bbfb64a"
+  version "0.128.1"
+  sha256 "a7210591864b65d199165f6538e59341796aaf080f2f04b7727654aa3ef1a0c3"
 
-  url "https://releases.yakkl.com/yakkl/stable/YAKKL_0.125.0_aarch64.dmg"
+  url "https://releases.yakkl.com/yakkl/stable/YAKKL_0.128.1_aarch64.dmg"
   name "YAKKL"
   desc "YAKKL desktop for AI workflow governance"
   homepage "https://yakkl.com"

@@ -5,13 +5,13 @@
 class Yakkl < Formula
   desc "YAKKL CLI — governance and lifecycle for AI-written code"
   homepage "https://yakkl.com"
-  version "0.125.0"
+  version "0.128.1"
   license "PROPRIETARY"
 
   on_macos do
     on_arm do
-      url "https://releases.yakkl.com/yakkl/stable/yakkl-v0.125.0-aarch64-apple-darwin.zip"
-      sha256 "d50ab063568cec3fea68f78c17d42de126acf94afa0178fe5af94f91c69ecfb0"
+      url "https://releases.yakkl.com/yakkl/stable/yakkl-v0.128.1-aarch64-apple-darwin.zip"
+      sha256 "56b7ae8a88d38f4d85025a9d7578c2f0440029cd3ae248ee569bc80e75e8c1d0"
     end
   end
 
